@@ -1,0 +1,11 @@
+# The only file BezelCue writes at runtime
+bezelcue_service_log.json
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local virtualenvs
+.venv/
+venv/
